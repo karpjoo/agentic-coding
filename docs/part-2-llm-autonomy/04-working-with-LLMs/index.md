@@ -1,7 +1,7 @@
 
 # LLM과 효과적으로 대화하기: 프롬프트, 컨텍스트, 하네스 엔지니어링
 
-> Part 1. 자율 관점에서 LLM 이해하기: 4강
+> [Part 1. 자율 관점에서 LLM 이해하기]: 4강
 
 ## 이 강의에서 다루는 내용
 
@@ -16,4 +16,5 @@
 | 4 | ▶️ [강의 영상 (YouTube)] | ⏳ 예정 |
 
 ---
-⬅ [Part 1 목차](../README.md) · 다음 강의: [Part 3의 1강] ➡
+
+⬅ [Part 1 목차](../README.md) · 다음 강의: [Part 3 통제 관점에서 AI Agent 이해하기](../../part-3-harness-control/README.md) ➡
