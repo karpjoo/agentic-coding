@@ -1,4 +1,4 @@
-name: Deploy MkDocs site
+name: Deploy Zensical site
 
 on:
   push:
@@ -19,9 +19,9 @@ jobs:
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v6
-        with: { python-version: "3.x" }
+        with: { python-version: "3.14" }
       - run: pip install zensical
-      - run: zensical build -f mkdocs.yml"
+      - run: zensical build -f mkdocs.yml --clean
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
