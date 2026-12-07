@@ -25,4 +25,4 @@
 
 
 ---
-⬅ [Part 4 목차](../README.md) · 다음 강의: [5강. Agentic SDLC: AI Agent의 자율성을 활용하면서 소프트웨어 개발 과정을 통제하기] ➡
+⬅ [Part 4 목차](../README.md) · 다음 강의: [Part 5. MACOW: Manual Agentic Coding Workflow(../part-5-macow/README.md)] ➡

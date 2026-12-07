@@ -13,8 +13,8 @@
 
 ## 자료
 
-| # | 자료 | 상태 |
-|---|---|---|
+| # | 제목 | 자료 | 상태 |
+|---|---|---|---|
 | 1 | 📄 [강의노트 PDF](./agentic_sdlc_metacognition_notes-v1.pdf) | ✅ 완료 |
 |   | 🖥️ [슬라이드 PDF] | ⏳ 예정 |
 |   | ▶️ [강의 영상 (YouTube)] | ⏳ 예정 |
@@ -24,4 +24,4 @@
 
 
 ---
-⬅ [Part 4 목차](../README.md) · 다음 강의: [5강. Agentic SDLC: AI Agent의 자율성을 활용하면서 소프트웨어 개발 과정을 통제하기] ➡
+⬅ [Part 4 목차](../README.md) · 다음 강의: [4강. Agentic Coding에서 SDLC를 어떻게 적용할 것인가?] ➡

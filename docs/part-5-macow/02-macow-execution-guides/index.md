@@ -26,4 +26,4 @@
 
 
 ---
-⬅ [Part 4 목차](../README.md) · 다음 강의: [2강. MACOW 실행 가이드(../02-execution-guides/index.md)] ➡
+⬅ [Part 5 목차](../README.md)
