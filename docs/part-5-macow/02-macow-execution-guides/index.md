@@ -15,7 +15,7 @@
 
 | # | 제목 | 자료 | 상태 |
 |---|---|---|---|
-| 1 | MACOW 실행 가이드 | 📄 [강의노트 PDF](./MACOW_intro-notes-v1.pdf) | ✅ 완료 |
+| 1 | MACOW 실행 가이드 | 📄 [강의노트 PDF](./MACOW-execution-guides-notes-v1.pdf) | ✅ 완료 |
 |  |  | 🖥️ [슬라이드 PDF] | ⏳ 예정 |
 |  |  | ▶️ [강의 영상 (YouTube)] | ⏳ 예정 |
 | 2 | MACOW 단계 레퍼런스 카드 14종 | 📄 [강의노트 PDF](./MACOW-stage-reference-cards-v1.pdf) | ✅ 완료 |
