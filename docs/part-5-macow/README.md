@@ -1,4 +1,9 @@
-# Part 5. 학습용 Manual Agentic Coding Workflow (MACOW) 배우기
 
-⬅ [전체 목차](../README.md#3-어떤-내용으로-구성되어-있는가)
+# Part 5. MACOW: Manual Agentic Coding Workflow
 
+⬅ [전체 목차](../README.md)
+
+| # | 강의 | 상태 |
+|---|---|---|
+| 1 | [MACOW 소개](./01-macow-introduction/index.md) | ✅ 완료 |
+| 2 | [MACOW 실행 가이드](./02-macow-execution-guides/index.md) | ✅ 완료 |
